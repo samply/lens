@@ -6,7 +6,7 @@
 
 <script lang="ts">
     import Chart, { type ChartTypeRegistry } from "chart.js/auto";
-    import { onMount } from "svelte";
+    import { onMount, untrack } from "svelte";
     import {
         getTotal,
         getStratum,
@@ -112,7 +112,7 @@
 
     // TODO: Use ChartConfiguration type here instead of "any"
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    let initialChartData: any = {
+    let initialChartData: any = untrack(() => ({
         type: chartType,
         data: {
             labels: ["", "", "", ""],
@@ -194,7 +194,7 @@
                 },
             },
         },
-    };
+    }));
 
     const accumulateValues = (valuesToAccumulate: string[]): number => {
         let aggregatedData = 0;
@@ -727,10 +727,11 @@
                         viewBox="0 -960 960 960"
                         width="24px"
                         fill="#e3e3e3"
-                        ><path
-                            d="M120-240v-80h240v80H120Zm0-200v-80h480v80H120Zm0-200v-80h720v80H120Z"
-                        /></svg
                     >
+                        <path
+                            d="M120-240v-80h240v80H120Zm0-200v-80h480v80H120Zm0-200v-80h720v80H120Z"
+                        />
+                    </svg>
                     <svg
                         width="20"
                         height="20"
@@ -774,10 +775,11 @@
                         viewBox="0 -960 960 960"
                         width="24px"
                         fill="#e3e3e3"
-                        ><path
-                            d="m80-280 150-400h86l150 400h-82l-34-96H196l-32 96H80Zm140-164h104l-48-150h-6l-50 150Zm328 164v-76l202-252H556v-72h282v76L638-352h202v72H548ZM360-760l120-120 120 120H360ZM480-80 360-200h240L480-80Z"
-                        /></svg
                     >
+                        <path
+                            d="m80-280 150-400h86l150 400h-82l-34-96H196l-32 96H80Zm140-164h104l-48-150h-6l-50 150Zm328 164v-76l202-252H556v-72h282v76L638-352h202v72H548ZM360-760l120-120 120 120H360ZM480-80 360-200h240L480-80Z"
+                        />
+                    </svg>
                     <svg
                         width="20"
                         height="20"

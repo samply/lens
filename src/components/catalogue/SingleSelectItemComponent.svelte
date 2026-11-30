@@ -37,9 +37,9 @@
 </script>
 
 {#if criterion.description}
-    <abbr part="lens-singleselect-item-underline" title={criterion.description}
-        >{criterion.name}</abbr
-    >
+    <abbr part="lens-singleselect-item-underline" title={criterion.description}>
+        {criterion.name}
+    </abbr>
 {:else}
     <span>{criterion.name}</span>
 {/if}

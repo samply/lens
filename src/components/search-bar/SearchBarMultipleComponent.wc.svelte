@@ -45,8 +45,10 @@
                 {#if !readOnly}
                     <button
                         part="lens-searchbar-multiple-add-button"
-                        onclick={addSearchBar}>+</button
+                        onclick={addSearchBar}
                     >
+                        +
+                    </button>
                 {/if}
             {:else}
                 <span part="lens-searchbar-multiple-or-indicator">or</span>

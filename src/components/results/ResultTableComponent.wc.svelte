@@ -20,7 +20,7 @@
     import InfoButtonComponent from "../buttons/InfoButtonComponent.wc.svelte";
     import Tooltip from "../informational/Tooltip.svelte";
     import { translate } from "../../helpers/translations";
-    import { onMount } from "svelte";
+    import { onMount, untrack } from "svelte";
     import { get } from "svelte/store";
     import { SvelteURL } from "svelte/reactivity";
 
@@ -209,14 +209,16 @@
     let activePage = $state(1);
     const defaultSortBy = $lensOptions?.tableOptions?.defaultSortBy;
     let sortColumnIndex = $state(
-        defaultSortBy === undefined
-            ? 0
-            : Math.max(
-                  0,
-                  headerData.findIndex(
-                      (header) => header.dataKey === defaultSortBy,
+        untrack(() =>
+            defaultSortBy === undefined
+                ? 0
+                : Math.max(
+                      0,
+                      headerData.findIndex(
+                          (header) => header.dataKey === defaultSortBy,
+                      ),
                   ),
-              ),
+        ),
     );
     let sortAscending = $state(
         ($lensOptions?.tableOptions?.defaultSortOrder ?? "asc") === "asc",
@@ -272,13 +274,14 @@
             {#if checkboxes}
                 <th
                     part="lens-result-table-header-cell lens-result-table-header-cell-checkbox"
-                    ><input
+                >
+                    <input
                         part="lens-result-table-header-checkbox"
                         type="checkbox"
                         checked={allChecked}
                         onchange={checkAllSites}
-                    /></th
-                >
+                    />
+                </th>
             {/if}
             <!-- eslint-disable-next-line svelte/require-each-key -->
             {#each headerData as header, index}
@@ -315,15 +318,16 @@
                 {#if checkboxes}
                     <td
                         part="lens-result-table-item-body-cell lens-result-table-item-body-cell-checkbox"
-                        ><input
+                    >
+                        <input
                             part="lens-result-table-item-body-checkbox"
                             type="checkbox"
                             checked={$datarequestsStore.includes(
                                 tableRow[0] as string,
                             )}
                             onchange={() => updateStoreOnCheck(tableRow)}
-                        /></td
-                    >
+                        />
+                    </td>
                 {/if}
                 {#each tableRow as data, index (index)}
                     <td part="lens-result-table-item-body-cell">
@@ -384,8 +388,10 @@
         <button
             part="lens-result-table-pagination-button lens-result-pagination-pagination-previous"
             disabled={activePage === 1}
-            onclick={() => (activePage -= 1)}>&#8592;</button
+            onclick={() => (activePage -= 1)}
         >
+            &#8592;
+        </button>
         <div part="lens-result-table-pagination-pagenumber">
             {activePage} / {tableRowData.length === 0
                 ? 1
@@ -396,8 +402,10 @@
             disabled={activePage ===
                 Math.ceil(tableRowData.length / pageSize) ||
                 tableRowData.length === 0}
-            onclick={() => (activePage += 1)}>&#8594;</button
+            onclick={() => (activePage += 1)}
         >
+            &#8594;
+        </button>
     </div>
 {/if}
 <slot name="beneath-pagination" />

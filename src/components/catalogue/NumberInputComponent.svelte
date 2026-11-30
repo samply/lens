@@ -116,9 +116,9 @@
             {onkeydown}
         />
         {#if element.unitText !== undefined}
-            <span part="lens-number-input-formfield-unit"
-                >{element.unitText}</span
-            >
+            <span part="lens-number-input-formfield-unit">
+                {element.unitText}
+            </span>
         {/if}
     </div>
     <span part="lens-number-input-range-separator">-</span>
@@ -135,9 +135,9 @@
             {onkeydown}
         />
         {#if element.unitText !== undefined}
-            <span part="lens-number-input-formfield-unit"
-                >{element.unitText}</span
-            >
+            <span part="lens-number-input-formfield-unit">
+                {element.unitText}
+            </span>
         {/if}
     </div>
     <AddButton onclick={addItem} {onkeydown} {inSearchBar} />
