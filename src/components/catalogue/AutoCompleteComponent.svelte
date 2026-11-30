@@ -7,7 +7,7 @@
         queryStore,
     } from "../../stores/query";
     import type { QueryItem } from "../../types/queryData";
-    import { onMount } from "svelte";
+    import { onMount, untrack } from "svelte";
     import { facetCounts } from "../../stores/facetCounts";
     import { lensOptions } from "../../stores/options";
     import { createIncrementalList } from "../../helpers/incrementalList.svelte";
@@ -27,7 +27,7 @@
     /**
      * list of criteria
      */
-    let criteria: Criteria[] = $state(element.criteria);
+    let criteria: Criteria[] = $state(untrack(() => element.criteria));
 
     const resolvesubgroup = (criterion: Criteria): Criteria[] => {
         let subgroups: Criteria[] = [];

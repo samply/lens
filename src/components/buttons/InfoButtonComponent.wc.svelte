@@ -51,12 +51,13 @@
         }
     };
 
-    const top =
+    let top = $derived(
         alignDialogue === "top-left" ||
-        alignDialogue === "top-right" ||
-        alignDialogue === "top-center"
+            alignDialogue === "top-right" ||
+            alignDialogue === "top-center"
             ? `bottom: ${buttonSize}px;`
-            : "";
+            : "",
+    );
 </script>
 
 <button

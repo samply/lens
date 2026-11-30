@@ -710,14 +710,14 @@
         <div part="lens-searchbar-chips">
             {#each queryGroup as queryItem (queryItem.id)}
                 <div part="lens-searchbar-chip">
-                    <span part="lens-searchbar-chip-name"
-                        >{queryItem.name}:</span
-                    >
+                    <span part="lens-searchbar-chip-name">
+                        {queryItem.name}:
+                    </span>
                     {#each queryItem.values as value (value.queryBindId)}
                         <span part="lens-searchbar-chip-item">
-                            <span part="lens-searchbar-chip-item-text"
-                                >{value.name}</span
-                            >
+                            <span part="lens-searchbar-chip-item-text">
+                                {value.name}
+                            </span>
                             <QueryExplainButtonComponent
                                 queryItemName={queryItem.name}
                                 queryItemValue={value}

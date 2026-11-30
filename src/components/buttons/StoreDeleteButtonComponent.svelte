@@ -19,7 +19,7 @@
 
     let { itemToDelete, resetToEmptySearchBar = () => {} }: Props = $props();
 
-    const { type, index, item } = itemToDelete;
+    let { type, index, item } = $derived(itemToDelete);
 
     /**
      * deletes the given item from the query
@@ -75,10 +75,11 @@
         xmlns="http://www.w3.org/2000/svg"
         fill="currentColor"
         viewBox="0 -960 960 960"
-        ><path
-            d="m336-280-56-56 144-144-144-143 56-56 144 144 143-144 56 56-144 143 144 144-56 56-143-144z"
-        /></svg
     >
+        <path
+            d="m336-280-56-56 144-144-144-143 56-56 144 144 143-144 56 56-144 143 144 144-56 56-143-144z"
+        />
+    </svg>
 </button>
 
 <style>

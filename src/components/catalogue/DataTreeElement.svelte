@@ -27,12 +27,13 @@
 
     let { element, layer = 1, treeOpen = false }: Props = $props();
 
-    const subCategoryName: string | null =
+    let subCategoryName: string | null = $derived(
         "subCategoryName" in element &&
-        element.subCategoryName !== undefined &&
-        element.subCategoryName !== null
+            element.subCategoryName !== undefined &&
+            element.subCategoryName !== null
             ? element.subCategoryName
-            : null;
+            : null,
+    );
 
     /**
      * watches the open tree nodes store to update the open state of the subcategorys
@@ -94,12 +95,13 @@
         });
     };
 
-    let finalParent: boolean =
+    let finalParent: boolean = $derived(
         !("childCategories" in element) &&
-        (!("fieldType" in element) ||
-            ("fieldType" in element &&
-                typeof element.fieldType === "string" &&
-                element.fieldType == "single-select"));
+            (!("fieldType" in element) ||
+                ("fieldType" in element &&
+                    typeof element.fieldType === "string" &&
+                    element.fieldType == "single-select")),
+    );
 
     const selectAllOptions = (): void => {
         if (!("criteria" in element)) return;
@@ -141,8 +143,10 @@
                     stroke="currentColor"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    stroke-width="2"><path d="m9 18 6-6-6-6" /></svg
+                    stroke-width="2"
                 >
+                    <path d="m9 18 6-6-6-6" />
+                </svg>
             </div>
             {"subCategoryName" in element && element.subCategoryName
                 ? element.subCategoryName
@@ -156,9 +160,9 @@
         {/if}
 
         {#if "infoLink" in element && element.infoLink !== undefined}
-            <a href={element.infoLink.link} target="_blank"
-                >{element.infoLink.display}</a
-            >
+            <a href={element.infoLink.link} target="_blank">
+                {element.infoLink.display}
+            </a>
         {/if}
 
         {#if finalParent && open}
