@@ -3,7 +3,7 @@ name: Linting
 on:
     pull_request:
     push:
-        branches-ignore: [renovate/minor]
+        branches: [main]
         tags: ["**"]
 
 jobs:
