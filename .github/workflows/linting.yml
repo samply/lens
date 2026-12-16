@@ -3,6 +3,8 @@ name: Linting
 on:
     pull_request:
     push:
+        branches-ignore: [renovate/minor]
+        tags: ["**"]
 
 jobs:
     verify-code:
