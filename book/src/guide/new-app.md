@@ -288,6 +288,8 @@ name: CI
 on:
     pull_request:
     push:
+        branches: [main]
+        tags: ["**"]
     workflow_dispatch:
 
 jobs:
