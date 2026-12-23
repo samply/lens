@@ -1,7 +1,7 @@
 {
     "name": "@samply/lens",
     "description": "A web component library for clinical data search and visualisation",
-    "version": "0.6.18",
+    "version": "0.6.19",
     "license": "Apache-2.0",
     "repository": {
         "type": "git",
@@ -35,14 +35,14 @@
     "devDependencies": {
         "@eslint/js": "^10.0.1",
         "@microsoft/api-extractor": "^7.61.2",
-        "@sveltejs/vite-plugin-svelte": "^7.3.3",
+        "@sveltejs/vite-plugin-svelte": "^7.4.0",
         "@types/node": "^26.6.12",
         "@types/uuid": "^11.0.0",
         "ajv-cli": "^5.0.0",
         "eslint": "^10.17.0",
         "eslint-config-prettier": "^10.2.0",
         "eslint-plugin-svelte": "^3.24.1",
-        "globals": "^17.15.0",
+        "globals": "^17.15.1",
         "husky": "^9.1.7",
         "jsdom": "^31.3.0",
         "lint-staged": "^17.7.1",
@@ -50,13 +50,13 @@
         "prettier-plugin-svelte": "^4.2.0",
         "rollup": "^4.71.1",
         "svelte": "^5.63.0",
-        "svelte-check": "^4.8.1",
+        "svelte-check": "^4.8.2",
         "ts-json-schema-generator": "^2.10.0",
         "typedoc": "^0.28.20",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.76.0",
+        "typescript-eslint": "^8.77.0",
         "unplugin-dts": "^1.1.2",
-        "vite": "^8.4.4",
+        "vite": "^8.4.5",
         "vitest": "^5.1.2"
     },
     "dependencies": {
