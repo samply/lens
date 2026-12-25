@@ -1,7 +1,7 @@
 {
     "name": "@samply/lens",
     "description": "A web component library for clinical data search and visualisation",
-    "version": "0.6.19",
+    "version": "0.6.20",
     "license": "Apache-2.0",
     "repository": {
         "type": "git",
@@ -56,7 +56,7 @@
         "typescript": "^6.0.3",
         "typescript-eslint": "^8.77.0",
         "unplugin-dts": "^1.1.2",
-        "vite": "^8.4.5",
+        "vite": "^8.4.6",
         "vitest": "^5.1.2"
     },
     "dependencies": {
