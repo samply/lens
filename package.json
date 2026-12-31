@@ -1,7 +1,7 @@
 {
     "name": "@samply/lens",
     "description": "A web component library for clinical data search and visualisation",
-    "version": "0.6.23",
+    "version": "0.6.24",
     "license": "Apache-2.0",
     "repository": {
         "type": "git",
@@ -34,7 +34,7 @@
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@microsoft/api-extractor": "^7.61.2",
+        "@microsoft/api-extractor": "^7.61.3",
         "@sveltejs/vite-plugin-svelte": "^7.4.0",
         "@types/node": "^26.6.12",
         "@types/uuid": "^11.0.0",
@@ -49,7 +49,7 @@
         "prettier": "^3.10.3",
         "prettier-plugin-svelte": "^4.2.0",
         "rollup": "^4.71.1",
-        "svelte": "^5.63.0",
+        "svelte": "^5.63.1",
         "svelte-check": "^4.8.2",
         "ts-json-schema-generator": "^2.10.0",
         "typedoc": "^0.28.20",
