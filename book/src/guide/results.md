@@ -26,7 +26,7 @@ When your application has [queried a backend](query.md) and receives results fro
 
 The `totals` field contains the total number of patients, samples, etc. The `stratifiers` field contains stratum counts (e.g. male, female) for each stratifier (e.g. gender). The specific stratifiers depend on the application. When you add a chart to your application you specify which stratifier it should display.
 
-[Focus](https://github.com/samply/focus) can return the Lens result format directly. If you are quering a FHIR server you can convert a FHIR measure report to the Lens result format using the [`measureReportToLensResult`](https://samply.github.io/lens/docs/functions/measureReportToLensResult.html) function.
+[Focus](https://github.com/samply/focus) can return the Lens result format directly. If you are querying a FHIR server you can convert a FHIR measure report to the Lens result format using the [`measureReportToLensResult`](https://samply.github.io/lens/docs/functions/measureReportToLensResult.html) function.
 
 ## Passing results to Lens
 
