@@ -34,5 +34,5 @@ For a more in depth description of the structure see [catalogue guide](../guide/
 | `lens-catalogue-wrapper`                   | Wrapper around all top-level nodes   |
 | `lens-catalogue-toggle-button`             | The expand/collapse toggle button    |
 | `lens-catalogue-toggle-button-closed-icon` | Icon when the catalogue is collapsed |
-| `lens-catalogue-toggle-button-icon`        | The icon stlye                       |
+| `lens-catalogue-toggle-button-icon`        | The icon style                       |
 | `lens-catalogue-toggle-button-open-text`   | The label next to the icon           |
