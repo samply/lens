@@ -1,7 +1,7 @@
 {
     "name": "@samply/lens",
     "description": "A web component library for clinical data search and visualisation",
-    "version": "0.6.25",
+    "version": "0.6.26",
     "license": "Apache-2.0",
     "repository": {
         "type": "git",
@@ -41,7 +41,7 @@
         "ajv-cli": "^5.0.0",
         "eslint": "^10.17.0",
         "eslint-config-prettier": "^10.3.0",
-        "eslint-plugin-svelte": "^3.25.0",
+        "eslint-plugin-svelte": "^3.26.0",
         "globals": "^17.15.1",
         "husky": "^9.1.7",
         "jsdom": "^31.3.0",
